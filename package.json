@@ -1,1 +1,1 @@
-{"name":"dusme-ha-online","version":"5.0.0","private":true,"scripts":{"start":"node server.js"},"engines":{"node":">=20"}}
+{"name":"dusme-ha-online","version":"6.0.0","private":true,"scripts":{"start":"node server.js"},"engines":{"node":">=20"},"dependencies":{"@dimforge/rapier3d-compat":"0.21.0"}}
